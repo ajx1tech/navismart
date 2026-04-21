@@ -1,4 +1,5 @@
 # 🏟️ NaviSmart — Crowd-Aware Stadium Navigation Assistant
+https://navismart-1079610432559.us-central1.run.app/
 
 LIVE DEMO--
 NaviSmart in Action:
