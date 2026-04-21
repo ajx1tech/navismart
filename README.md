@@ -1,5 +1,9 @@
 # 🏟️ NaviSmart — Crowd-Aware Stadium Navigation Assistant
 
+LIVE DEMO--
+NaviSmart in Action:
+https://www.loom.com/share/5a2d02541d384313b61bb4ac9219c7c3
+
 > Built for PromptWars: Virtual Hackathon | Challenge: Physical Event Experience
 
 ## 🎯 Challenge Vertical
